@@ -25,3 +25,45 @@
 
 
 ## Businesses
+### Read
+*As a user, I want the businesses available to be displayed in an appealing fashion.
+ * When I navigate to a business's page:
+   * I want to be able to view more details about the business and its reviews.  
+### Create
+*As a logged in user, I want to be able to create a new business.  
+ * When I'm on the create business page 
+   * I would like to enter the information for the new business on a simple form and have it create the new business.
+ * When invalid data is input on the create business page
+   *I would like the website to inform me of the invalid information.
+### Update
+*As a logged in user, I want to be able to update a businesses information that belongs to me.
+  * When on the edit business page
+    * I want to be able to make adjustments and changes to the name, phone email, location, and description of my business.
+    * If any of the updated information is invalid I would like the website to inform me.
+### Delete
+* As a logged in user, I want to be able to delete an existing business that belongs to me when it is no longer needed. 
+  * When on the view business page of a page that belongs to me 
+    * I would like there to be a button I can click to delete the business entirely. 
+ 
+## Reviews
+### Read
+*As a user, I want the business's reviews to be displayed on their page. 
+### Create
+*As a logged in user, I want to be able to create a new review for a business.  
+ * When I'm on the create review page 
+   * I would like to enter the review and the rating of the business and have it displayed on the business page.
+ * When invalid data is input on the create review page
+   *I would like the website to inform me of the invalid information.
+### Update
+*As a logged in user, I want to be able to update a review that I previously left on a business.
+  * When on the edit review page
+    * I want to be able to make adjustments to the review and rating. 
+    * If any of the updated information is invalid I would like the website to inform me.
+### Delete
+* As a logged in user, I want to be able to delete an existing review that belongs to me. 
+  * When on the page that the review was previously left:  
+    * I would like there to be a button I can click to delete the review.
+
+
+
+
