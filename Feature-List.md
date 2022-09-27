@@ -10,9 +10,9 @@
 * Logged in user will be able to leave a review/rating for a business
 * Logged in user will be able to edit and delete reviews that belong to them 
 
-3. Profile 
-* User will be able to look at their own profile, showing their businesses and the reviews they have left.
-* They will also be able to look at other users profiles and see their reviews 
+3. Favorites 
+* Users will be able to add a business to their favors favorite, as well as remove them from their favorites 
+* User will be able to look at their own profile and have a section that will show their favorite businesses .
 
 4. Maps
 * The location of the businesses will show up on the map 
