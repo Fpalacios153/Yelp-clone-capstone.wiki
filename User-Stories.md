@@ -6,6 +6,8 @@
         * So that I can access the site's functionality
   * When I enter invalid data on the sign-up form:
       * I would like the form to show what information provided was invalid.
+         *so that the information can be corrected.
+
  
 ### Log in
   * As a returning user, I want to be able to log in with a provided log-in form.
