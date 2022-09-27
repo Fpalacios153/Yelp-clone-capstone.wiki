@@ -10,6 +10,8 @@
 | password        | string     | not null    |
 | image           | string     |             |
 
+
+
  ** Businesses Table **
 | Column          | Data Types | Details     |
 | id              | integer    | primary key |
@@ -23,6 +25,8 @@
 | zip             | integer    |             |
 | country         | string     |             |
 | owner_id        | integer    |             |
+
+
 
  ** Review Table **
 | Column          | Data Types | Details     |
