@@ -19,6 +19,8 @@
 
 ## Bonus features
 5. Search
-* The search bar will give results to the user that match their query, either by name or type of food.  
-6. Amenities 
-* Owner of the businesses will be able to change the amenities that they provide and have the display on their page
+* The search bar will give results to the user that match their query, either by name or type of food.
+  
+6. Friends  
+* Users will be able to add and remove friends from their friends list
+* Users will be able to view their friends profiles
