@@ -64,6 +64,16 @@
   * When on the page that the review was previously left:  
     * I would like there to be a button I can click to delete the review.
 
+## Profile
+### Read
+*As a logged in user, I want to be able to view my profile page and see my business and the  left on other businesses. 
+*As a logged in user, I want to be able to view other users profiles.  
+
+### Update
+*As a logged in user, I want to be able to update my profile information if any changed happen.
+  * When on my profile page 
+    * I want to be able to make adjustments to my information. 
+    * If any of the updated information is invalid I would like the website to inform me.
 
 
 
