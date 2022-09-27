@@ -20,3 +20,6 @@
 
 ### Profile edit form
 ![Screen Shot 2022-09-27 at 3 03 52 PM](https://user-images.githubusercontent.com/101391912/192645968-3acfa454-64d4-4be9-9270-0da70a44f7e3.png)
+
+### Log out
+![Screen Shot 2022-09-27 at 3 06 56 PM](https://user-images.githubusercontent.com/101391912/192646297-4f77a4b4-a638-422a-8daf-20cbd1e387e7.png)
