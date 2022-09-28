@@ -224,7 +224,7 @@ Updates and returns an existing business
     * Body:
       ```json
       {
-        "message": "Project couldn't be found",
+        "message": "Business couldn't be found",
         "statusCode": 404
       }
       ```
@@ -256,6 +256,218 @@ Updates and returns an existing business
     ```json
     {
       "message": "Business couldn't be found",
+      "statusCode": 404
+    }
+    ```
+## Reviews 
+
+### Get all reviews of a business 
+
+Returns all the reviews of a specific business 
+* Require Authentication: true
+* Request
+  * Method: GET
+  * URL: api/businesses/:businessId/reviews
+  * Body: none
+* Successful Response
+  * Status Code: 200
+  * Headers:
+    * Content-Type: application/json
+  * Body:
+
+    ```json
+      {
+        "reviews": {
+          "1":{
+            "id": 1,
+            "user_id":1,
+            "business_id": "1",
+            "review": "this place sucked, the food was cold and the service took forever",
+            "rating": "1",
+          }
+        }
+    }
+    ```
+
+
+### Get reviews of a current user business
+
+Returns the details of a business specified by its id
+* Require Authentication: true
+* Request
+  * Method: GET
+  * URL: api/reviews/user
+  * Body: none
+* Successful Response
+  * Status Code: 200
+  * Headers:
+    * Content-Type: application/json
+  * Body:
+
+    ```json
+        "1":{
+            "id": 1,
+            "user_id":1,
+            "business_id": "1",
+            "review": "this place sucked, the food was cold and the service took forever",
+            "rating": "1",
+          }
+    ```
+* Error response: Couldn't find a Reviews with the specified id
+
+* Status Code: 404
+
+    * Headers:
+
+    * Content-Type: application/json
+    * Body:
+      ```json
+      {
+        "message": "Review for user couldn't be found",
+        "statusCode": 404
+      }
+      ```
+
+### Create a Review
+
+Creates and returns a new review
+* Require Authentication: true
+* Request
+  * Method: POST
+  * URL: api/businesses/:businessId/reviews
+  * Headers: 
+    * Content-Type: application/json
+  * Body: 
+  ```json
+         {
+            "review": "this place sucked, the food was cold and the service took forever",
+            "rating": "1",
+          }
+  ```
+* Successful Response
+  * Status Code: 201
+  * Headers:
+    * Content-Type: application/json
+  * Body:
+
+    ```json
+          {
+           "id": 2,
+           "user_id":1,
+           "business_id": "1",
+           "review": "this place sucked, the food was cold and the service took forever",
+           "rating": "1",
+          }
+    ```
+* Error response: Body validation error
+
+  * Status Code: 400
+
+  * Headers:
+    * Content-Type: application/json
+  * Body:
+    ```json
+    {
+      "message": "Validation Error",
+      "statusCode": 400,
+      "errors": {
+            "review": "Review can not be more than 500 characters",
+            "rating": "Rating must be between 1-5",
+          }
+   
+      }
+    }
+    ```
+
+### Edit an existing review
+Updates and returns an existing review
+* Require Authentication: true
+* Request
+  * Method: PUT
+  * URL: /api/review/:reviewId
+  * Headers: 
+    * Content-Type: application/json
+  * Body: 
+    ```json
+        {
+           "review": "this place suckedEDITED, the food was cold and the service took forever",
+           "rating": "1",
+          }
+    ```
+* Successful Response
+  * Status Code: 200
+  * Headers:
+    * Content-Type: application/json
+  * Body: 
+    ```json
+          {
+           "id": 2,
+           "user_id":1,
+           "business_id": "1",
+           "review": "this place suckedEDITED, the food was cold and the service took forever",
+           "rating": "1",
+          }
+          
+    ```
+* Error response: Body validation error
+
+  * Status Code: 400
+
+  * Headers:
+    * Content-Type: application/json
+  * Body:
+    ```json
+    {
+      "message": "Validation Error",
+      "statusCode": 400,
+         "errors": {
+            "review": "Review can not be more than 500 characters",
+            "rating": "Rating must be between 1-5",
+          }
+    }
+    ```
+* Error response: Couldn't find a review with the specified id
+
+* Status Code: 404
+
+    * Headers:
+
+    * Content-Type: application/json
+    * Body:
+      ```json
+      {
+        "message": "Review couldn't be found",
+        "statusCode": 404
+      }
+      ```
+
+
+### Deletes an existing Review  
+* Require Authentication: true
+* Request
+  * Method: DELETE
+  * URL: api/reviews/:reviewId
+  * Body: none
+* Successful Response
+  * Status Code: 200
+  * Headers:
+    * Content-Type: application/json
+  * Body:
+  ```json
+  {
+    "message": "Successfully deleted",
+    "statusCode": 200
+  }
+  ```
+* Error response: Couldn't find a review with the specified id
+  * Status Code: 404
+  * Headers:
+    * Content-Type: application/json
+  * Body:
+
+    ```json
+    {
+      "message": "Review couldn't be found",
       "statusCode": 404
     }
     ```
